@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Music note -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M48,30 L70,26 L70,62 A8,7 0 1,1 64,55.5 L64,36 L54,38 L54,68 A8,7 0 1,1 48,61.5 Z" />
+    <!-- Snowflake -->
+    <path
+        android:strokeColor="#FFB3E5FC"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M36,38 L36,54 M29,42 L43,50 M29,50 L43,42" />
+</vector>

@@ -39,8 +39,8 @@ app/src/test/  unit tests for the timing rules and game loop
 
 ## Building
 
-GitHub Actions (`.github/workflows/freeze-dance.yml`) runs the unit tests and builds a debug APK
-on every push that touches `freeze-dance/`. Download the APK from the run's **Artifacts** section
+GitHub Actions (`.github/workflows/build.yml`) runs the unit tests and builds a debug APK
+on every push to `main` and on every pull request. Download the APK from the run's **Artifacts** section
 and install it on a phone (allow "install unknown apps" for your browser or file manager).
 
 Locally, with Android Studio or the Android SDK installed:

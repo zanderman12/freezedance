@@ -1,5 +1,8 @@
 # Freeze Dance (Android)
 
+[![Build](https://github.com/zanderman12/freezedance/actions/workflows/build.yml/badge.svg)](https://github.com/zanderman12/freezedance/actions/workflows/build.yml)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support%20the%20developer-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/alexcates)
+
 Start music in Spotify (or any music app), open Freeze Dance, tap **Start**. The app pauses and
 resumes the music at random times. When the music stops, everyone freezes.
 
@@ -74,3 +77,8 @@ Locally, with Android Studio or the Android SDK installed:
   control that app instead.
 - If Spotify has been closed by the system, "play" may not wake it. The in-game warning covers this.
 - Spotify takes about a quarter-second to resume after "play".
+
+## Support the developer
+
+Freeze Dance is free, with no ads. If your family enjoys it, you can
+[buy me a coffee](https://buymeacoffee.com/alexcates). Thank you! ☕

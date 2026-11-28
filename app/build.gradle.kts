@@ -17,8 +17,23 @@ android {
         versionName = "1.0.0"
     }
 
+    // Release signing comes from environment variables (set by the release workflow from GitHub
+    // secrets). Without them, release builds fall back to the debug key so they still install.
+    val releaseKeystore = System.getenv("FREEZEDANCE_KEYSTORE")
+    signingConfigs {
+        if (releaseKeystore != null) {
+            create("release") {
+                storeFile = file(releaseKeystore)
+                storePassword = System.getenv("FREEZEDANCE_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("FREEZEDANCE_KEY_ALIAS")
+                keyPassword = System.getenv("FREEZEDANCE_KEY_PASSWORD")
+            }
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
             isMinifyEnabled = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
